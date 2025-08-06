@@ -1,0 +1,8 @@
+com\fooddelivery\orderservice1\controller\OrderController.class
+com\fooddelivery\orderservice1\Orderservice1Application.class
+com\fooddelivery\orderservice1\client\MenuItemDTO.class
+com\fooddelivery\orderservice1\client\RestaurantClient.class
+com\fooddelivery\orderservice1\entity\Order.class
+com\fooddelivery\orderservice1\entity\OrderItem.class
+com\fooddelivery\orderservice1\entity\OrderStatus.class
+com\fooddelivery\orderservice1\repository\OrderRepository.class
